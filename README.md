@@ -1,4 +1,12 @@
 # PurchaseRequest Flow 🚀
+## 🌐 Live Demo
+
+- **Web app:** https://purchaserequest-flow-web.onrender.com
+- **API:** https://purchaserequest-flow-api.onrender.com
+
+> Hosted on Render's free plan. If the app has been idle, the first load can take up to 1 minute while the server wakes up.
+
+**Demo login:** use any account from the "User Roles and Seed Demo Credentials" table below.
 ### Enterprise Internal Purchase Request & Approval Management Platform
 
 **PurchaseRequest Flow** is a full-stack, enterprise-grade web application built to streamline and digitize corporate purchase requisitions, multi-tier approval workflows, spending tracking, and immutable audit compliance.
