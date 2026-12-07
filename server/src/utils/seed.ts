@@ -719,7 +719,7 @@ export const seedDatabase = async (force: boolean = false): Promise<void> => {
 // If run directly via ts-node
 if (require.main === module) {
   (async () => {
-    const { connectDatabase } = await import('../config/db');
+    const { connectDatabase } = await import('../config/db.js');
     await connectDatabase();
     await seedDatabase(true);
     process.exit(0);
